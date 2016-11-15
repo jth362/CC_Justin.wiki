@@ -25,4 +25,37 @@ I have the foundation of skills for creating the general program (camera intake,
 I will need to develop a style of creating the image in a way that appears as a portrait. At the very least, the portraits will resemble pointilism for the time available to work, but I am interested in trying to create a simulation of oil paintings like those found at https://www.youtube.com/watch?v=bYmhPCCUSYQ. Furthermore, I will need to learn how to use motion detection and speech libraries in processing. 
 
 ## What do you hope your users/participants will take away from the experience?
-On a deeper level, I hope that participants will consider the shift in creation of personal images over time, starting with painted portraits that took quite a bit of time to create to modern times where one can recreate their own image with a digital camera in seconds.
+ I hope that participants will consider think about the shift in portraiture over time, starting with painted portraits that took quite a bit of time to create all the way to modern times where one can recreate their own image with a digital camera in seconds.
+
+## Calendar 
+1. Week 1 (Nov 14 - Nov 18)
+     Begin building base of code  
+     Research options for Processing libraries  
+     Have first iteration of painting code created  
+2. Week 2 (Nov 21 - Nov 25)  
+     Prepare Demo 1  
+      * Paints portrait  
+      * Saves to array  
+     Develop motion detection aspect of code  
+     Continue work on painting code  
+     Begin interface visuals
+3. Week 3 (Nov 28 - Dec 2)  
+     Prepare Demo 2  
+     * First iteration of interface visuals
+     * Greets participant in text  
+     * Paints portrait  
+     * Saves to array  
+     Develop speech aspect of code
+4. Week 4 (Dec 5 - Dec 9)  
+     Prepare Demo 3  
+     * Finalzing interface visuals  
+     * Greets participant in text and speech  
+     * Paints portrait  
+     * Saves to array and displays others  
+     Work on any bugs and adjust sketch as necessary
+5. Week 5 (Dec 12 - Dec 16)  
+     Prepare Preview
+     * Intend to run as fully functional  
+     Fix bugs where necessary
+6. Week 6 (Dec 19 - Dec 23)  
+     Fix any issues, present at exhibition
