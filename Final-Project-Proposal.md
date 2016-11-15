@@ -22,7 +22,7 @@ I will exhibit the project on my laptop. I will need a seat for participants to 
 I have the foundation of skills for creating the general program (camera intake, image painting).
 
 ## What skills and techniques do you need to research and learn?
-I will need to develop a style of creating the image in a way that appears as a portrait. At the very least, the portraits will resemble pointilism for the time available to work, but I am interested in trying to create a simulation of oil paintings like those found at https://www.youtube.com/watch?v=bYmhPCCUSYQ. Furthermore, I will need to learn how to use motion detection and speech libraries in processing. 
+I will need to develop a style of creating the image in a way that appears as a portrait. At the very least, the portraits will resemble pointilism for the time available to work, but I am interested in trying to create a variety of simulations so that portraits will vary even more from person to person (very interested in oil painting simulation https://www.youtube.com/watch?v=bYmhPCCUSYQ). Furthermore, I will need to learn how to use motion detection and speech libraries in processing. 
 
 ## What do you hope your users/participants will take away from the experience?
  I hope that participants will consider think about the shift in portraiture over time, starting with painted portraits that took quite a bit of time to create all the way to modern times where one can recreate their own image with a digital camera in seconds.
